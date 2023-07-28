@@ -1,5 +1,3 @@
-# E-Commerce API - README
-
 ## Overview
 
 Welcome to the E-Commerce API! This API is a simplified e-commerce platform with a single endpoint that performs a checkout action. It takes a list of watch IDs and returns the total cost based on the provided watch catalog, including associated prices and discounts.
