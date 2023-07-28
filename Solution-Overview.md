@@ -21,7 +21,7 @@ The project is organized into the following components:
 
 ## Automated Testing
 
-Automated testing is an essential part of this API. The `ECommerceCheckout.Tests` project contains unit and integration tests to ensure the correct functionality of the API.
+Automated testing is an essential part of this API. The project contains unit and integration tests to ensure the correct functionality of the API.
 
 ## Improvements and Future Considerations
 
