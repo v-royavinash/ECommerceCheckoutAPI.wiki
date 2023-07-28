@@ -74,9 +74,9 @@ Follow the steps below to set up and run the API:
 
 5. Run the API project by pressing F5 or selecting "Start Debugging" from the "Debug" menu.
 
-The API will be up and running at `https://localhost:44361/api/Checkout`.
+The API will be running at `https://localhost:44361/api/Checkout`. If you want to access it in your local environment, you should replace ":44361" with the appropriate port number that you are using locally.
 
-![User manual](Wiki/Images/PostManAPI.gif)
+![User manual](https://raw.githubusercontent.com/v-royavinash/ECommerceCheckoutAPI/main/Wiki/Images/PostManAPI.gif)
 
 ## Swagger Documentation
 
@@ -86,5 +86,5 @@ The API includes Swagger documentation for easy exploration of the endpoints. Af
 http://localhost:44361/swagger/index.html
 
 ```
-![User manual](Wiki/Images/UserManual.gif)
+![User manual](https://raw.githubusercontent.com/v-royavinash/ECommerceCheckoutAPI/main/Wiki/Images/UserManual.gif)
 The Swagger UI provides an interactive way to interact with the API's endpoints and test the functionality.
